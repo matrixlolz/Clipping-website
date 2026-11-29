@@ -4,7 +4,7 @@ Use this checklist when configuring the app in Whop.
 
 ## 1) Set app ID locally
 
-- In `.env`, set `VITE_WHOP_APP_ID` to your Whop app ID (`app_...`).
+- In `.env`, set `NEXT_PUBLIC_WHOP_APP_ID` to your Whop app ID (`app_...`).
 - Restart `npm run dev` after env changes.
 
 ## 2) Configure permissions in Whop dashboard
